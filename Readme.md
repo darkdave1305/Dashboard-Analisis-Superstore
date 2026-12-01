@@ -1,22 +1,24 @@
-# 📊 Dashboard Analisis Superstore 2014-2017
+# Dashboard Analisis Superstore 2014-2017 - Business Analyst Project
 
-Dashboard analisis penjualan dataset Superstore periode 2014-2017.
-Dibuat dengan Excel / Power BI untuk portofolio Data Analyst.
+## Tahap 1: Dashboard Penjualan (Power BI)
+Dashboard umum untuk melihat gambaran besar penjualan 2014-2017.
 
-## ✨ Insight Utama
-- **Tahun Tertinggi**: Penjualan tertinggi terjadi pada tahun 2017
-- **Segment Terbaik**: Segment `Consumer` memberikan profit tertinggi sebesar 57.45Rb
-- **Region Terbaik**: Region `West` memiliki profit tertinggi
+## Tahap 2: Perbaikan Sistem Diskon (Excel, SQL, Tableau, Jira, Trello)
+Setelah dashboard umum, saya dalami kategori yang bermasalah.
 
-## 📈 Fitur Dashboard
-- Bar Chart: Penjualan per Tahun
-- KPI Cards: Profit per Segment
-- Pie Chart: Distribusi Penjualan per Produk  
-- Filter: Profit per Region
+### Masalah
+Tables rugi -$17,725, 62% berasal dari East (-$11,025) karena diskon rata-rata 26%.
 
-## 🛠 Tools Digunakan
-- Microsoft Excel / Power BI
-- Dataset: Sample Superstore
+### Bukti
+- excel pivot table region.jpeg - Profit Tables per Region
+- excel pivot table category.jpeg - Profit per Sub-Category
+- SQL.jpeg - 8 Query validasi di DBeaver
+- tableau.jpeg - Visualisasi Profit vs Discount
+- insight excel.jpeg - Insight & Rekomendasi batasi diskon max 20%
 
-## 👨‍💻 Dibuat oleh
-David Utomo
+### Eksekusi
+- jira.jpeg - Jira Board 5/5 Done
+- trelo.jpeg - Trello Board 4/4 Done
+
+## Tools
+Excel, SQL, Tableau, Power BI, Jira, Trello
